@@ -1,0 +1,56 @@
+.loading-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  z-index: 999;
+}
+
+.loading-logo {
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 5px solid slategray;
+  border-top: 5px solid dodgerblue;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-text {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.loading-logo img, .bname {
+  width: 100px;
+  height: auto;
+  margin-bottom: 7px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.bname{
+  font-family: 'Poppins', sans-serif;
+ }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

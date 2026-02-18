@@ -1,0 +1,63 @@
+.weather-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 150px;
+}
+
+.weather-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #fff;
+  /* border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); */
+}
+
+.main-box {
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.15); /*25*/
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.main-box:hover {
+  transform: scale(1.05);
+}
+
+.main-box:active {
+  transform: scale(0.95);
+}
+
+.small-box {
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.15); /*25*/
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.small-box:hover {
+  transform: scale(1.05);
+}
+
+.small-box {
+  transform: scale(0.95);
+}

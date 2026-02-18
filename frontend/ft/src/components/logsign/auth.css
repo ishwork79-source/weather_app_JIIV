@@ -1,0 +1,64 @@
+.auth-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  text-align: center;
+  color: #fff;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form input {
+  padding: 10px;
+  border-radius: 6px;
+  outline: none;
+  background: rgb(232, 240, 254);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.auth-form input:hover {
+  transform: scale(1.05);
+}
+
+.auth-form input:active {
+  transform: scale(0.95);
+}
+
+.auth-form input::placeholder {
+  color: slategray;
+  font-weight: 500;
+}
+
+.auth-form button {
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.auth-form button:hover {
+  transform: scale(1.05);
+}
+
+.auth-form button:active {
+  transform: scale(0.95);
+}
+
+.auth-container h2 {
+  margin-bottom: 30px;
+}
